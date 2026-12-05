@@ -167,17 +167,19 @@
     <div class="wrap">
       <header class="section-head">
         <p class="eyebrow">New demo apps</p>
-        <h2>Two public demos on the way</h2>
-        <p class="section-lede">Small, complete apps I'm building to show how I work end to end. They will use sample data only, with source and a live demo linked here when they're ready.</p>
+        <h2>Open-source demos</h2>
+        <p class="section-lede">Small, complete apps that show how I work end to end, with sample data only. LaunchKit is public; the booking app will be next.</p>
       </header>
       <div class="demo-grid">
-        <!-- When a demo ships: change the badge to "Live demo", add its screenshot, and link the repo and live URL. -->
-        <article class="demo-card" id="demo-fastapi-stripe">
-          <p class="badges"><span class="badge badge-soon">Coming soon</span></p>
-          <div class="wire" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
-          <h3>FastAPI + Stripe SaaS starter</h3>
-          <p>A starter template for a subscription product, built on FastAPI with Stripe payments.</p>
-          <ul class="tech-row" aria-label="Technologies"><li>FastAPI</li><li>Stripe</li><li>Python</li></ul>
+        <article class="demo-card is-live" id="demo-fastapi-stripe">
+          <div class="card-media"><img src="assets/projects/launchkit/card.webp" width="800" height="500" alt="LaunchKit landing page with the product headline and four feature cards." loading="lazy" decoding="async"></div>
+          <div class="card-body">
+            <p class="badges"><span class="badge badge-live">Public repo</span><span class="badge">Sample data</span></p>
+            <h3><a href="projects/launchkit.html">LaunchKit: FastAPI + Stripe SaaS starter</a></h3>
+            <p>A starter for subscription products: accounts, plans, Stripe checkout, a customer dashboard and an admin panel. It runs locally with sample data, including a demo mode that does not need a Stripe account.</p>
+            <ul class="tech-row" aria-label="Technologies"><li>FastAPI</li><li>Stripe</li><li>SQLAlchemy</li><li>HTMX</li><li>Python</li></ul>
+            <p class="card-links"><a href="projects/launchkit.html">Read the case study <span aria-hidden="true">→</span></a><a href="https://github.com/shamshadkhalil/fastapi-stripe-saas-starter" rel="noopener noreferrer">Repository <span aria-hidden="true">↗</span></a></p>
+          </div>
         </article>
         <article class="demo-card" id="demo-react-node-booking">
           <p class="badges"><span class="badge badge-soon">Coming soon</span></p>
