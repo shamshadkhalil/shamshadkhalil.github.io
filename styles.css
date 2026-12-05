@@ -224,14 +224,16 @@ a:hover {
   color: var(--text);
 }
 
-.nav-github {
+.nav-github,
+.nav-linkedin {
   color: var(--gold) !important;
   border: 1px solid var(--border-strong);
   padding: 0.35rem 0.75rem;
   border-radius: 999px;
 }
 
-.nav-github:hover {
+.nav-github:hover,
+.nav-linkedin:hover {
   border-color: var(--gold);
   background: var(--gold-dim);
 }
@@ -646,8 +648,15 @@ a:hover {
   width: min(38rem, calc(100% - 2rem));
 }
 
-.contact-inner .btn {
+.contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
   margin-top: 1.5rem;
+}
+
+.contact-inner .btn {
+  margin-top: 0;
 }
 
 /* Footer */
@@ -667,6 +676,13 @@ a:hover {
 }
 
 .site-footer p {
+  margin: 0;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
   margin: 0;
 }
 
@@ -768,7 +784,8 @@ a:hover {
     color: var(--text);
   }
 
-  .nav-github {
+  .nav-github,
+  .nav-linkedin {
     margin-top: 0.75rem;
     border: 1px solid var(--border-strong);
     text-align: center;
