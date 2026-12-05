@@ -2,13 +2,11 @@
 
 Personal developer portfolio of [Shamshad Khalil](https://github.com/shamshadkhalil).
 
-**Live site:** https://shamshadkhalil.github.io
+**Live site:** https://shamshadkhalil.dev (also served at https://shamshadkhalil.github.io)
 
-This is a static site — HTML, CSS, and a little JavaScript — hosted on GitHub Pages. There is no build step. A custom domain can be added later without changing the site’s folder structure.
+A static site: plain HTML, CSS and a small script, hosted on GitHub Pages. There is no build step and no framework, so it stays fast.
 
 ## Preview locally
-
-Open `index.html` in a browser, or from this folder run:
 
 ```bash
 python3 -m http.server 8080
@@ -16,11 +14,21 @@ python3 -m http.server 8080
 
 Then visit <http://localhost:8080>.
 
-## Contents
+## What is on the site
 
-- Introduction and services
-- Selected work: Whale Desk, Smart Office CRM, the Urdu magazine platform, VisionMotion AI, and Office AI ERP
-- Skills and tech stack
-- Contact, currently via [GitHub](https://github.com/shamshadkhalil)
+- Hero, services and how I work
+- Projects grid, with a case-study page for each project in `projects/`
+- A "New demo apps" section for upcoming demos
+- Skills, open-source work in progress, and contact
+- Dark and light themes (follows the system setting, with a toggle)
+
+## Adding a demo app
+
+Open `index.html`, find the `demos` section, and replace a "Coming soon" card with a screenshot, a short description and links to the repository and the live demo.
+
+## Notes
+
+- Project screenshots come from the public showcase repositories and live in `assets/projects/`.
+- The private Whale Desk source repository is never linked.
 
 © 2026 Shamshad Khalil. All rights reserved.
